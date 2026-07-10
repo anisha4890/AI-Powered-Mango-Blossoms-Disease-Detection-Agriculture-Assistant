@@ -1,0 +1,26 @@
+# Python virtual environment
+venv/
+backend/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+*.pt
+
+# YOLO runs
+runs/
+
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# Uploaded and generated images
+backend/uploads/
+backend/results/
+
+# Frontend generated files
+frontend/dist/

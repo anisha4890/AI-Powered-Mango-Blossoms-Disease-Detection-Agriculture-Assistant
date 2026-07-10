@@ -1,0 +1,152 @@
+body{
+
+  margin:0;
+
+  font-family: Arial, sans-serif;
+
+  background:#f3f8f2;
+
+}
+
+
+
+.app{
+
+  max-width:900px;
+
+  margin:auto;
+
+  padding:30px;
+
+  text-align:center;
+
+}
+
+
+
+h1{
+
+  color:#2e7d32;
+
+  font-size:40px;
+
+}
+
+
+
+.subtitle{
+
+  color:#555;
+
+  margin-bottom:30px;
+
+}
+
+
+
+.upload-box,
+.result-card,
+.chatbot{
+
+
+  background:white;
+
+  padding:25px;
+
+  margin:25px 0;
+
+  border-radius:15px;
+
+  box-shadow:0px 4px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+button{
+
+  background:#2e7d32;
+
+  color:white;
+
+  border:none;
+
+  padding:12px 25px;
+
+  margin:15px;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+}
+
+
+
+button:hover{
+
+  background:#1b5e20;
+
+}
+
+
+
+textarea{
+
+  width:80%;
+
+  height:80px;
+
+  margin-top:15px;
+
+  padding:10px;
+
+}
+
+
+
+select{
+
+  padding:8px;
+
+  margin:10px;
+
+}
+
+
+
+.result-item{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  padding:10px;
+
+}
+
+
+
+.recommendation{
+
+  background:#e8f5e9;
+
+  padding:15px;
+
+  border-radius:10px;
+
+}
+
+
+
+.chat-answer{
+
+  background:#f1f8e9;
+
+  padding:15px;
+
+  border-radius:10px;
+
+  text-align:left;
+
+}
