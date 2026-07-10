@@ -1,1 +1,1 @@
-# AI-Powered-Mango-Blossoms-Disease-Detection-Agriculture-Assistant
+# AI-Powered-Mango-Blossoms-Disease-Detection- & Agriculture-Assistant
